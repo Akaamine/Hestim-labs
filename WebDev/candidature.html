@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulaire de candidature</title>
+</head>
+<body>
+    <h2>Formulaire de candidature</h2>
+    <form action="candidature.php" method="post">
+        <label for="nom">Nom: </label>
+        <input type="text" name="nom"><br>
+
+        <label for="prenom">Prénom: </label>
+        <input type="text" name="prenom"><br>
+
+        <label for="email">Email: </label>
+        <input type="email" name="email"><br>
+
+        <label for="age">Âge: </label>
+        <input type="number" name="age"><br>
+
+        <label for="specialite">Spécialité: </label>
+        <select name="specialite">
+            <option value="IA">Intelligence artificielle</option>
+            <option value="cybersecurite">Cybersécurité</option>
+            <option value="cloud">Cloud Computing</option>
+        </select><br>
+
+        <label for="niveau">Niveau: </label>
+        <input type="radio" name="niveau" value="1">
+        1ère année
+        <input type="radio" name="niveau" value="2">
+        2ème année
+        <input type="radio" name="niveau" value="3">
+        3ère année
+        <br>
+
+        <label for="competences[]"
+        <input type="checkbox" name="competences[]" value="PHP"> PHP
+        <input type="checkbox" name="competences[]" value="Java"> Java
+        <input type="checkbox" name="competences[]" value="Python"> Python
+        <input type="checkbox" name="competences[]" value="JavaScript"> Javascript
+        <br>
+
+        <label for="motivation">Message de motivation:</label><br>
+        <textarea name="motivation"></textarea>
+        <br>
+
+        <input type="submit" value="Enregistrer">
+        <input type="reset" value="Annuler">
+    </form>
+</body>
+</html>
