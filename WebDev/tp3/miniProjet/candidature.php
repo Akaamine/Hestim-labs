@@ -15,10 +15,13 @@
             echo "Âge: $age<br>";
             echo "Spécialité: $specialite<br>";
             echo "Niveau: $niveau<br>";
+            echo "Compétences: ";
             foreach($_POST["competences"] as $competences) {
                 echo "$competences ";
             }
-            echo "Motivation: $motivation";
-        }  
+            echo "<br>Motivation: <br>$motivation";
+        }  else {
+            echo "Veuillez bien remplir les champs obligatoires(nom/prénom/email)";
+        }
     }
 ?>
