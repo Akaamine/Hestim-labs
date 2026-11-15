@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inscription</title>
+</head>
+<body>
+    <form action="inscription.php" method="post">
+        <label for="nom">Nom :</label>
+        <input type="text" name="nom" id="nom"><br>
+        
+        <label for="prenom">Prenom :</label>
+        <input type="text" name="prenom" id="prenom"><br>
+        
+        <label for="email">Email :</label>
+        <input type="email" name="email" id="email"><br>
+        
+        <label for="tel">Tel :</label>
+        <input type="tel" name="tel" id="tel"><br>
+        
+        <label for="naissance">Date de naissance :</label>
+        <input type="date" name="naissance" id="naissance"><br>
+        
+        <label for="pays">Pays :</label>
+        <select name="pays" id="pays">
+            <option value="maroc">Maroc</option>
+            <option value="senegal">Sénegal</option>
+            <option value="france">France</option>
+            <option value="usa">USA</option>
+        </select><br>
+        
+        <label for="genre">Genre :</label>
+        <input type="radio" name="genre" value="femme">Femme
+        <input type="radio" name="genre" value="homme">Homme<br>
+
+        <label for="fillieres[]">Fillière :</label>
+        <input type="checkbox" name="fillieres[]" id="checkbox1" value="info">Génie informatique
+        <input type="checkbox" name="fillieres[]" id="checkbox2" value="elec">Génie électrique
+        <input type="checkbox" name="fillieres[]" id="checkbox3" value="civil">Génie civil<br>
+
+        <label for="comment">Commentaire :</label>
+        <textarea name="comment" id="comment"></textarea><br>
+        
+        <input type="submit" value="Enregister">
+        <input type="reset" value="Annuler"><br>
+    </form>
+</body>
+</html>
